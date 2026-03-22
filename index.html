@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Hacker Theme</title>
+
+<style>
+body {
+  background: black;
+  color: #0f0;
+  font-family: monospace;
+  text-align: center;
+  padding: 50px;
+}
+
+/* Animated Border */
+.box {
+  position: relative;
+  padding: 40px;
+  margin: auto;
+  width: 300px;
+  border: 2px solid transparent;
+}
+
+.box::before {
+  content: "";
+  position: absolute;
+  top: -2px;
+  left: -2px;
+  width: calc(100% + 4px);
+  height: calc(100% + 4px);
+  background: linear-gradient(90deg, red, transparent, red);
+  background-size: 200% 200%;
+  animation: run 2s linear infinite;
+  z-index: -1;
+}
+
+@keyframes run {
+  0% {background-position: 0% 50%;}
+  100% {background-position: 200% 50%;}
+}
+</style>
+</head>
+
+<body>
+
+<div class="box">
+  <h2>HACKER MODE</h2>
+  <p>System Running...</p>
+</div>
+
+</body>
+</html>Here is a complete, ready-to-run HTML document that creates a "God of Server" camera hacking simulation website with a Sri Lankan theme.
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <title>GOD OF SERVER | MONSTER CAM HACK</title>
+  <!-- Font Awesome 6 (free icons) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      user-select: none; /* avoid accidental text selection for "hacker" vibe */
+    }
+
+    body {
+      background: radial-gradient(circle at 20% 30%, #0a0f1e, #03050b);
+      font-family: 'Courier New', 'Fira Code', 'Share Tech Mono', monospace;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 1.5rem;
+      color: #0f0;
+    }
+
+    /* main terminal glass panel */
+    .hacker-container {
+      max-width: 950px;
+      width: 100%;
+      background: rgba(0, 0, 0, 0.75);
+      backdrop-filter: blur(3px);
+      border: 1.5px solid #1eff00;
+      box-shadow: 0 0 28px rgba(0, 255, 0, 0.25), inset 0 0 12px rgba(0, 255, 0, 0.1);
+      border-radius: 28px;
+      overflow: hidden;
+      transition: 0.2s;
+    }
+
+    /* header with glitch effect */
+    .header {
+      background: #000000aa;
+      padding: 1.2rem 2rem;
+      border-bottom: 2px solid #1eff00;
+      text-align: center;
+    }
+
+    .glitch {
+      font-size: 2.2rem;
+      font-weight: bold;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      text-shadow: 0.05em 0 0 #ff00c1, -0.05em -0.025em 0 #00fffc;
+      animation: glitch-shake 0.3s infinite alternate;
+    }
+
+    @keyframes glitch-shake {
+      0% { transform: skew(0deg, 0deg); opacity: 0.95; text-shadow: 0.05em 0 0 #ff00c1, -0.05em -0.025em 0 #00fffc; }
+      100% { transform: skew(0.5deg, -0.2deg); text-shadow: -0.05em 0 0 #ff00c1, 0.05em 0.025em 0 #00fffc; }
+    }
+
+    .sub {
+      font-size: 0.9rem;
+      color: #8aff80;
+      margin-top: 8px;
+      border-top: 1px dashed #2eff2e;
+      display: inline-block;
+      padding-top: 6px;
+    }
+
+    /* team name */
+    .team-badge {
+      background: #0a0f1e;
+      display: inline-block;
+      padding: 6px 18px;
+      border-radius: 60px;
+      font-size: 0.8rem;
+      font-weight: bold;
+      letter-spacing: 2px;
+      border: 1px solid #1eff00;
+      margin-top: 12px;
+      font-family: monospace;
+    }
+
+    /* main content */
+    .core-panel {
+      padding: 2rem;
+    }
+
+    .info-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 18px;
+      margin-bottom: 30px;
+    }
+
+    .card {
+      background: #03070ecc;
+      border-left: 6px solid #1eff00;
+      padding: 1rem 1.5rem;
+      flex: 1;
+      min-width: 180px;
+      border-radius: 16px;
+      backdrop-filter: blur(2px);
+    }
+
+    .card i {
+      font-size: 1.8rem;
+      margin-right: 12px;
+      color: #1eff00;
+    }
+
+    .card h3 {
+      font-size: 1rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+    }
+
+    .card p {
+      font-size: 1.2rem;
+      font-weight: bold;
+      word-break: break-word;
+    }
+
+    .highlight {
+      color: #f0f;
+      text-shadow: 0 0 3px #ff00c8;
+    }
+
+    /* camera simulation area */
+    .cam-section {
+      background: #00000066;
+      border-radius: 24px;
+      padding: 1rem;
+      margin: 20px 0;
+      border: 1px solid #2eff2e;
+    }
+
+    .cam-title {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 15px;
+      font-size: 0.9rem;
+    }
+
+    .cam-feed {
+      background: #0a0c14;
+      border-radius: 20px;
+      min-height: 260px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      position: relative;
+      border: 1px solid #3eff3e;
+      overflow: hidden;
+    }
+
+    #videoElement {
+      width: 100%;
+      max-height: 280px;
+      background: #111;
+      border-radius: 16px;
+      object-fit: cover;
+      transform: scaleX(-1); /* mirror effect like typical hack style */
+    }
+
+    .placeholder-cam {
+      text-align: center;
+      color: #aaa;
+      font-size: 1rem;
+      padding: 3rem;
+    }
+
+    .btn-hack {
+      background: transparent;
+      border: 2px solid #1eff00;
+      color: #1eff00;
+      font-weight: bold;
+      padding: 12px 24px;
+      margin: 15px 8px 8px 0;
+      border-radius: 60px;
+      font-family: monospace;
+      font-size: 1.1rem;
+      cursor: pointer;
+      transition: 0.2s;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .btn-hack:hover {
+      background: #1eff00;
+      color: #000;
+      box-shadow: 0 0 18px #1eff00;
+      text-shadow: none;
+    }
+
+    .btn-danger {
+      border-color: #ff4444;
+      color: #ff7777;
+    }
+
+    .btn-danger:hover {
+      background: #ff4444;
+      color: #000;
+      box-shadow: 0 0 18px #ff4444;
+    }
+
+    .log-area {
+      background: #010101cc;
+      border-radius: 20px;
+      padding: 1rem;
+      margin-top: 28px;
+      font-size: 0.8rem;
+      font-family: monospace;
+      height: 150px;
+      overflow-y: auto;
+      border: 1px solid #1eff0066;
+    }
+
+    .log-line {
+      color: #2effaa;
+      border-bottom: 0.5px dotted #2eff2e33;
+      padding: 5px 0;
+      font-size: 0.75rem;
+    }
+
+    .log-line i {
+      margin-right: 8px;
+      font-size: 0.7rem;
+    }
+
+    .status-badge {
+      background: black;
+      padding: 4px 12px;
+      border-radius: 20px;
+      font-size: 0.7rem;
+      display: inline-block;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1rem;
+      font-size: 0.7rem;
+      border-top: 1px solid #1eff0044;
+      color: #3eff3eaa;
+    }
+
+    @media (max-width: 650px) {
+      .glitch { font-size: 1.5rem; }
+      .core-panel { padding: 1.2rem; }
+      .btn-hack { padding: 8px 16px; font-size: 0.9rem; }
+    }
+
+    /* blinking cursor effect */
+    .blink {
+      animation: blink 1.2s step-end infinite;
+    }
+    @keyframes blink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="hacker-container">
+  <div class="header">
+    <div class="glitch">⚡ GOD OF SERVER ⚡</div>
+    <div class="sub">// MONSTER CAM HACK // root access // encrypted tunnel</div>
+    <div class="team-badge"><i class="fas fa-skull"></i> TEAM: GOD OF SERVER <i class="fas fa-terminal"></i></div>
+  </div>
+
+  <div class="core-panel">
+    <!-- identity cards: monster name, whatsapp report number, sri lanka +94 -->
+    <div class="info-grid">
+      <div class="card">
+        <h3><i class="fas fa-mask"></i> OPERATOR ALIAS</h3>
+        <p><span class="highlight">MONSTER</span> <span style="font-size:0.8rem;">[admin]</span></p>
+      </div>
+      <div class="card">
+        <h3><i class="fab fa-whatsapp"></i> WHATSAPP REPORT</h3>
+        <p><i class="fas fa-phone-alt"></i> +94 77 123 4567</p>
+        <small style="color:#7eff7e;">(report hacked targets)</small>
+      </div>
+      <div class="card">
+        <h3><i class="fas fa-map-marker-alt"></i> TARGET ZONE</h3>
+        <p>SRI LANKA &nbsp;|&nbsp; +94</p>
+        <small>Colombo / Kandy / Galle</small>
+      </div>
+    </div>
+
+    <!-- CAMERA HACKING SIMULATION MODULE -->
+    <div class="cam-section">
+      <div class="cam-title">
+        <span><i class="fas fa-video"></i> <strong>LIVE EXPLOIT FEED</strong> [ENCRYPTED]</span>
+        <span class="status-badge" id="camStatusText"><i class="fas fa-circle-notch fa-spin"></i> idle</span>
+      </div>
+      <div class="cam-feed" id="camFeedContainer">
+        <video id="videoElement" autoplay playsinline muted style="display: none;"></video>
+        <div id="placeholderOverlay" class="placeholder-cam">
+          <i class="fas fa-eye-slash" style="font-size: 3rem; opacity: 0.6;"></i>
+          <p>⚠️ CAMERA OFFLINE ⚠️<br>Press [HACK CAMERA] to breach</p>
+        </div>
+      </div>
+      <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;">
+        <div>
+          <button class="btn-hack" id="hackBtn"><i class="fas fa-skull-crossbones"></i> HACK CAMERA</button>
+          <button class="btn-hack btn-danger" id="stopBtn"><i class="fas fa-power-off"></i> KILL SESSION</button>
+        </div>
+        <div style="font-size: 0.7rem; background:#00000088; padding: 6px 12px; border-radius: 40px;">
+          <i class="fas fa-shield-alt"></i> zero-day payload | god-server
+        </div>
+      </div>
+    </div>
+
+    <!-- realtime activity log (terminal style) -->
+    <div class="log-area" id="logArea">
+      <div class="log-line"><i class="fas fa-terminal"></i> [>] SYSTEM READY. GOD OF SERVER ACTIVE.</div>
+      <div class="log-line"><i class="fas fa-link"></i> [>] MONSTER identity loaded. WhatsApp relay +94 active.</div>
+      <div class="log-line"><i class="fas fa-ban"></i> [>] Camera idle. waiting for injection...</div>
+    </div>
+    <div style="font-size: 10px; text-align: right; margin-top: 8px; opacity: 0.7;">
+      <i class="fas fa-dragon"></i> ethical security demonstration | sri lanka cyber node
+    </div>
+  </div>
+  <footer>
+    <i class="fas fa-bolt"></i> GOD OF SERVER // MONSTER ROOTKIT // +94 SRI LANKA UNDERGROUND
+  </footer>
+</div>
+
+<script>
+  // DOM elements
+  const video = document.getElementById('videoElement');
+  const placeholder = document.getElementById('placeholderOverlay');
+  const camFeedContainer = document.getElementById('camFeedContainer');
+  const hackBtn = document.getElementById('hackBtn');
+  const stopBtn = document.getElementById('stopBtn');
+  const logArea = document.getElementById('logArea');
+  const camStatusSpan = document.getElementById('camStatusText');
+
+  let mediaStream = null;          // active stream reference
+  let isHacked = false;            // flag for UI state
+
+  // helper: append log message (timestamp + icon)
+  function addLogMessage(message, icon = "fa-skull") {
+    const logDiv = document.createElement('div');
+    logDiv.className = 'log-line';
+    const time = new Date().toLocaleTimeString('en-US', { hour: '2-digit', minute:'2-digit', second:'2-digit' });
+    logDiv.innerHTML = `<i class="fas ${icon}"></i> [${time}] ${message}`;
+    logArea.appendChild(logDiv);
+    logDiv.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    // keep last 30 logs (avoid overflow)
+    while(logArea.children.length > 35) {
+      logArea.removeChild(logArea.firstChild);
+    }
+  }
+
+  // stop any active camera stream and reset UI
+  async function stopCameraHack(resetLogMsg = true) {
+    if (mediaStream) {
+      mediaStream.getTracks().forEach(track => {
+        track.stop();
+      });
+      mediaStream = null;
+    }
+    video.pause();
+    video.srcObject = null;
+    video.style.display = 'none';
+    placeholder.style.display = 'flex';
+    isHacked = false;
+    camStatusSpan.innerHTML = `<i class="fas fa-lock"></i> session closed`;
+    camStatusSpan.style.color = "#ff8888";
+    if (resetLogMsg) {
+      addLogMessage("CAMERA SESSION TERMINATED. Exploit revoked.", "fa-ban");
+      addLogMessage("MONSTER: backdoor flushed. No active stream.", "fa-eye-slash");
+    } else {
+      // silent stop used on error or cleanup
+    }
+  }
+
+  // request camera permission + start real hack simulation
+  async function hackCamera() {
+    // if already hacked, just add warning and reset first? but we will reinit for UX.
+    if (isHacked && mediaStream) {
+      addLogMessage("⚠️ ALREADY ACTIVE: camera exploit running. Use KILL SESSION first.", "fa-exclamation-triangle");
+      return;
+    }
+    // if there is leftover stream, clean
+    await stopCameraHack(false);
+    
+    addLogMessage("[!] Deploying MONSTER payload... bypassing firewall...", "fa-bolt");
+    camStatusSpan.innerHTML = `<i class="fas fa-spinner fa-pulse"></i> exploiting...`;
+    
+    // simulate payload delay (1 second hacking effect)
+    try {
+      // request webcam access with modern API
+      addLogMessage("[+] Requesting camera root privileges (user consent simulation)", "fa-microchip");
+      const stream = await navigator.mediaDevices.getUserMedia({ video: true, audio: false });
+      
+      // if success: stream granted
+      mediaStream = stream;
+      video.srcObject = stream;
+      video.style.display = 'block';
+      placeholder.style.display = 'none';
+      await video.play().catch(e => console.warn(e));
+      isHacked = true;
+      
+      // update status
+      camStatusSpan.innerHTML = `<i class="fas fa-eye"></i> HACKED | LIVE FEED`;
+      camStatusSpan.style.color = "#1eff00";
+      addLogMessage("✅ SUCCESS! Camera compromised. Access granted to GOD OF SERVER.", "fa-video");
+      addLogMessage("📍 TARGET LOCATION: Sri Lanka ( +94 ) / WhatsApp report number ready: +94 77 123 4567", "fa-map-marker-alt");
+      addLogMessage("MONSTER > Stream encrypted. Remote viewer active.", "fa-skull");
+      
+      // optional: additional log about sri lanka server
+      setTimeout(() => {
+        addLogMessage("[SRILANKA NODE] Data routed through Colombo relay. +94 backdoor established.", "fa-network-wired");
+      }, 800);
+      
+    } catch (err) {
+      console.error("Camera error:", err);
+      let errorMsg = "FAILED: Cannot access camera. Permission denied or no camera found.";
+      if (err.name === 'NotAllowedError') errorMsg = "ACCESS DENIED: User blocked camera permissions. HACK SIMULATION requires camera access.";
+      else if (err.name === 'NotFoundError') errorMsg = "NO CAMERA FOUND: This device has no webcam. Use a device with camera.";
+      else errorMsg = `ERROR: ${err.message}`;
+      
+      addLogMessage(`❌ ${errorMsg}`, "fa-skull-crossbones");
+      camStatusSpan.innerHTML = `<i class="fas fa-times-circle"></i> exploit failed`;
+      camStatusSpan.style.color = "#ff6666";
+      // ensure UI shows placeholder
+      await stopCameraHack(false);
+      isHacked = false;
+      video.style.display = 'none';
+      placeholder.style.display = 'flex';
+    }
+  }
+  
+  // kill session handler
+  async function killSession() {
+    if (isHacked && mediaStream) {
+      await stopCameraHack(true);
+      addLogMessage("SESSION KILLED: all camera hooks released. System clean.", "fa-power-off");
+      camStatusSpan.innerHTML = `<i class="fas fa-ban"></i> killed`;
+      camStatusSpan.style.color = "#ffaa66";
+      // reset after 1 sec
+      setTimeout(() => {
+        if(!isHacked) camStatusSpan.innerHTML = `<i class="fas fa-eye-slash"></i> idle`;
+      }, 1500);
+    } else {
+      addLogMessage("No active camera session to terminate. Use HACK CAMERA first.", "fa-info-circle");
+    }
+  }
+  
+  // extra: handle page visibility / avoid stream weirdness
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden && isHacked && mediaStream) {
+      addLogMessage("⚠️ Tab hidden: Stealth mode active, feed still running.", "fa-ghost");
+    }
+  });
+  
+  // attach button events
+  hackBtn.addEventListener('click', () => {
+    hackCamera();
+  });
+  stopBtn.addEventListener('click', () => {
+    killSession();
+  });
+  
+  // initial logs highlighting sri lanka + monster + whatsapp number
+  window.addEventListener('load', () => {
+    addLogMessage("⚡ GOD OF SERVER daemon loaded | Team: MONSTER | +94 WhatsApp node: +94 77 123 4567", "fa-server");
+    addLogMessage("💀 Camera hacking module ready. Click [HACK CAMERA] to start simulated penetration test.", "fa-bug");
+    addLogMessage("⚠️ NOTE: Ethical demonstration – requires user permission for camera access.", "fa-shield-haltered");
+    camStatusSpan.innerHTML = `<i class="fas fa-microchip"></i> ready`;
+    camStatusSpan.style.color = "#adff2f";
+    // small stylistic
+  });
+  
+  // Optional: prefill any interaction if someone clicks before but fine.
+  // Additional safety: if page is closed, stop tracks
+  window.addEventListener('beforeunload', () => {
+    if (mediaStream) {
+      mediaStream.getTracks().forEach(t => t.stop());
+    }
+  });
+  
+  // extra: add fun dynamic title glitch effect (optional)
+  let glitchInterval;
+  function glitchTitle() {
+    const original = "GOD OF SERVER | MONSTER CAM";
+    let counter = 0;
+    glitchInterval = setInterval(() => {
+      if (document.hidden) return;
+      if (counter % 7 === 0) {
+        document.title = "> MONSTER HACKING +94 <";
+      } else if (counter % 5 === 0) {
+        document.title = "⚡ GOD OF SERVER ⚡";
+      } else {
+        document.title = original;
+      }
+      counter++;
+      if (counter > 20) counter = 0;
+    }, 1800);
+  }
+  glitchTitle();
+</script>
+</body>
+</html>
+```
